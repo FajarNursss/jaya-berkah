@@ -108,7 +108,7 @@ export default function HomePage() {
       itemListElement: lpgProducts.map((product) => ({
         "@type": "Offer",
         itemOffered: {
-          "@type": "Product",
+          // "@type": "Product",
           name: catalogSchemaNames[product.id] ?? product.shortName,
           description: product.summary,
           image: `${SITE_URL}${product.image}`,
